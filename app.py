@@ -71,4 +71,4 @@ def server_error(e):
     return jsonify({"success": False, "message": "Internal server error"}), 500
 
 if __name__ == "__main__":
-    app.run(debug=True, host="0.0.0.0", port=3071)
+    app.run(debug=True, host="0.0.0.0", port=3072)
