@@ -7,7 +7,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: aiinhome-aivista/new_agent_22_BE
+  IMAGE_NAME: aiinhome-aivista/new_agent_22_be
   CONTAINER_NAME: new-agent-22-be
   PORT: 3071
 
