@@ -31,7 +31,7 @@ except ImportError as e:
 
 logging.basicConfig(level=logging.INFO)
 app = Flask(__name__)
-CORS(app, resources={r"/api/*": {"origins": "http://localhost:5173"}})
+CORS(app, resources={r"/api/*": {"origins": "http://187.127.163.17:3073"}})
 
 try:
     app.register_blueprint(requirement_bp, url_prefix="/api/requirements")
